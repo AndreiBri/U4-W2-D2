@@ -24,4 +24,20 @@ public class RubricaTelefonica {
         System.out.println("Aggiungo/aggiornato: " + nome + " ==> " + telefono);
 
     }
+
+    public boolean rimuoviContatto(String nome) {
+        if (nome == null || nome.trim().isEmpty()) {
+            System.out.println("Errore: nome non valido");
+            return false;
+        }
+
+        String rimosso = contatti.remove(nome.trim());
+        if (rimosso != null) {
+            System.out.println("Rimosso contatto: " + nome);
+            return true;
+        } else {
+            System.out.println("Contatto non trovato: " + nome);
+            return false;
+        }
+    }
 }

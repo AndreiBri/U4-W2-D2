@@ -15,5 +15,10 @@ void main(String[] args) {
     es3.RubricaTelefonica rubrica = new es3.RubricaTelefonica();
 
     rubrica.aggiungiContatto("Mario Verdi", "12324567890");
+    rubrica.aggiungiContatto("Anna Verdi", "3409876543");
+    rubrica.aggiungiContatto("Luca Bianchi", "3201112223");
+    rubrica.aggiungiContatto("Mario Rossi", "3339998888");
 
+    System.out.println("\nRimozione Luca Bianchi: \n");
+    rubrica.rimuoviContatto("Luca Bianchi");
 }
