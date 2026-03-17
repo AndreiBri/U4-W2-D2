@@ -1,34 +1,35 @@
 package es1;
 
-import java.util.ArrayList;
-import java.util.List;
+import java.util.*;
 
 public class ParoleDuplicate {
 
-    public static void esegui(String[] args) {
-        if (args.length == 0) {
-            System.out.println("Errore: fornire il numero N e poi N parole come argomento");
-            System.out.println("Esempio: java Main 5 ciao mondo ciao java");
-            return;
+    public static void esegui() {
+        // valori di prova hard-coded
+        String[] input = {"casa", "cane", "gatto", "casa", "auto", "cane", "sole", "luna", "sole"};
+
+        List<String> tutte = Arrays.asList(input);   // o new ArrayList<>(Arrays.asList(input))
+
+        Set<String> uniche = new HashSet<>(tutte);
+        System.out.println("Numero parole distinte: " + uniche.size());
+
+        List<String> duplicate = new ArrayList<>();
+        Set<String> viste = new HashSet<>();
+
+        for (String parola : tutte) {
+            if (!viste.add(parola) && !duplicate.contains(parola)) {
+                duplicate.add(parola);
+            }
         }
 
-        int n;
-        try {
-            n = Integer.parseInt(args[0]);
-        } catch (NumberFormatException e) {
-            System.out.println("Primo argomento deve essere un numero intero");
-            return;
-        }
+        System.out.println("Parole duplicate: " + duplicate);
 
-        if (args.length != n + 1) {
-            System.out.println("Devono esserci esattamente" + n + " parole dopo il numero");
-            return;
-        }
+        List<String> ordinate = new ArrayList<>(uniche);
+        Collections.sort(ordinate);
 
-        List<String> tutte = new ArrayList<>();
-        for (int i = 1; i < args.length; i++) {
-            tutte.add(args[i]);
+        System.out.println("\nParole distinte in ordine alfabetico:");
+        for (String s : ordinate) {
+            System.out.println("  " + s);
         }
-
     }
 }
