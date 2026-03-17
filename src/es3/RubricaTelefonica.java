@@ -1,6 +1,7 @@
 package es3;
 
 import java.util.HashMap;
+import java.util.Map;
 
 public class RubricaTelefonica {
 
@@ -40,4 +41,26 @@ public class RubricaTelefonica {
             return false;
         }
     }
+
+    public String cercaPerTelefono(String telefono) {
+        if (telefono == null || telefono.trim().isEmpty()) {
+            return null;
+        }
+
+        for (Map.Entry<String, String> entry : contatti.entrySet()) {
+            if (entry.getValue().equals(telefono.trim())) {
+                return entry.getKey();
+            }
+        }
+        return null;
+    }
+
+    public String cercaPerNome(String nome) {
+        if (nome == null || nome.trim().isEmpty()) {
+            return null;
+        }
+        return contatti.get(nome.trim());
+    }
+
+
 }
