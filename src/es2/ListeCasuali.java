@@ -28,5 +28,15 @@ public class ListeCasuali {
         System.out.println("Stessa lista ma in reverse \n");
         System.out.println(inversa);
 
+        System.out.println("Valori in posizioni Pari (indice 0,2,4....) \n");
+        for (int i = 0; i < lista.size(); i += 2) {
+            System.out.println("  posizione " + i + " ==> " + lista.get(i));
+        }
+
+        System.out.println("\nValori in posizione Dispari (indice 1,3,5....)");
+        for (int i = 1; i < lista.size(); i += 2) {
+            System.out.println(" posizione " + i + " ==> " + lista.get(i));
+        }
+
     }
 }
