@@ -20,6 +20,8 @@ public class RubricaTelefonica {
             return;
         }
 
+        contatti.put(nome.trim(), telefono.trim());
+        System.out.println("Aggiungo/aggiornato: " + nome + " ==> " + telefono);
 
     }
 }

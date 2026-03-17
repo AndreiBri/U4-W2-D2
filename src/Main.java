@@ -10,4 +10,10 @@ void main(String[] args) {
 
     System.out.println("Esercizio 2 Liste casuali \n");
     es2.ListeCasuali.esegui();
+
+    System.out.println("\n Esercizio 3 Rubrica Telefonica \n");
+    es3.RubricaTelefonica rubrica = new es3.RubricaTelefonica();
+
+    rubrica.aggiungiContatto("Mario Verdi", "12324567890");
+
 }
