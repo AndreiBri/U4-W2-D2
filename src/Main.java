@@ -19,6 +19,8 @@ void main(String[] args) {
     rubrica.aggiungiContatto("Luca Bianchi", "3201112223");
     rubrica.aggiungiContatto("Mario Rossi", "3339998888");
 
+    rubrica.stampaRubrica();
+
     System.out.println("\nRicerca numero di Anna Verdi:");
     String num = rubrica.cercaPerNome("Anna Verdi");
     System.out.println(num != null ? num : "Non trovato");
@@ -28,6 +30,7 @@ void main(String[] args) {
     System.out.println(persona != null ? persona : "Non trovato");
 
     System.out.println("\nRimozione Luca Bianchi: \n");
-    rubrica.rimuoviContatto("Luca Bianchi");
+    rubrica.rimuoviContatto("Luca Bianchi \n");
 
+    rubrica.stampaRubrica();
 }

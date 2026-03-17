@@ -62,5 +62,18 @@ public class RubricaTelefonica {
         return contatti.get(nome.trim());
     }
 
+    public void stampaRubrica() {
+        if (contatti.isEmpty()) {
+            System.out.println("La rubrica è vuota.");
+            return;
+        }
 
+        System.out.println("=== RUBRICA TELEFONICA ===");
+        System.out.println("Totale contatti: " + contatti.size());
+        System.out.println("------------------------");
+
+        for (Map.Entry<String, String> entry : contatti.entrySet()) {
+            System.out.println(entry.getKey() + " ==> " + entry.getValue());
+        }
+    }
 }
