@@ -21,5 +21,12 @@ public class ListeCasuali {
 
         System.out.println("Lista di " + n + " numeri casuali (ordinati)");
         System.out.println(lista);
+
+        List<Integer> inversa = new ArrayList<>(lista);
+        Collections.reverse(lista);
+
+        System.out.println("Stessa lista ma in reverse \n");
+        System.out.println(inversa);
+
     }
 }
